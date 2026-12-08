@@ -1,0 +1,501 @@
+Employee_ID,Gender,Age,Department,Job_Level,Salary_INR,Tenure_Years,Attrition,Employment_Status,Exit_Type,Exit_Reason,Hire_Date,Exit_Date,Data_As_Of
+EMP0001,Female,40,Operations,Mid-Level,559000,5.3,No,Active,Not Applicable,Not Applicable,2021-07-30,,2026-12-01
+EMP0002,Female,27,Operations,Junior,483000,9.8,No,Active,Not Applicable,Not Applicable,2017-03-01,,2026-12-01
+EMP0003,Male,27,Operations,Mid-Level,554000,8.6,No,Active,Not Applicable,Not Applicable,2018-04-26,,2026-12-01
+EMP0004,Female,44,Operations,Senior,984000,8.3,No,Active,Not Applicable,Not Applicable,2018-08-14,,2026-12-01
+EMP0005,Female,37,Human Resources,Mid-Level,646000,3.8,No,Active,Not Applicable,Not Applicable,2023-02-24,,2026-12-01
+EMP0006,Male,43,Finance,Entry,349000,9.7,No,Active,Not Applicable,Not Applicable,2017-03-30,,2026-12-01
+EMP0007,Female,38,Sales,Senior,1042000,8.4,No,Active,Not Applicable,Not Applicable,2018-06-25,,2026-12-01
+EMP0008,Female,39,Sales,Entry,350000,4.0,No,Active,Not Applicable,Not Applicable,2022-12-11,,2026-12-01
+EMP0009,Male,30,Sales,Mid-Level,597000,2.6,No,Active,Not Applicable,Not Applicable,2024-05-04,,2026-12-01
+EMP0010,Male,31,Human Resources,Mid-Level,616000,1.3,No,Active,Not Applicable,Not Applicable,2025-08-17,,2026-12-01
+EMP0011,Female,30,Finance,Junior,481000,9.9,No,Active,Not Applicable,Not Applicable,2016-12-30,,2026-12-01
+EMP0012,Female,35,Technology,Mid-Level,790000,8.6,No,Active,Not Applicable,Not Applicable,2018-05-14,,2026-12-01
+EMP0013,Female,38,Sales,Entry,284000,1.2,No,Active,Not Applicable,Not Applicable,2025-09-16,,2026-12-01
+EMP0014,Female,34,Human Resources,Entry,314000,1.0,No,Active,Not Applicable,Not Applicable,2025-11-13,,2026-12-01
+EMP0015,Female,33,Finance,Junior,439000,3.5,No,Active,Not Applicable,Not Applicable,2023-05-22,,2026-12-01
+EMP0016,Male,31,Marketing,Manager,1389000,1.3,No,Active,Not Applicable,Not Applicable,2025-08-05,,2026-12-01
+EMP0017,Female,26,Finance,Senior,1029000,7.1,No,Active,Not Applicable,Not Applicable,2019-11-01,,2026-12-01
+EMP0018,Female,22,Sales,Senior,1021000,2.2,No,Active,Not Applicable,Not Applicable,2024-10-06,,2026-12-01
+EMP0019,Male,32,Sales,Entry,318000,7.9,No,Active,Not Applicable,Not Applicable,2019-01-08,,2026-12-01
+EMP0020,Female,46,Finance,Mid-Level,650000,0.6,No,Active,Not Applicable,Not Applicable,2026-05-06,,2026-12-01
+EMP0021,Female,39,Sales,Entry,364000,4.3,No,Active,Not Applicable,Not Applicable,2022-08-23,,2026-12-01
+EMP0022,Male,57,Technology,Manager,1587000,4.9,No,Active,Not Applicable,Not Applicable,2022-01-05,,2026-12-01
+EMP0023,Female,31,Technology,Junior,470000,3.7,No,Active,Not Applicable,Not Applicable,2023-03-07,,2026-12-01
+EMP0024,Male,21,Technology,Mid-Level,733000,8.3,No,Active,Not Applicable,Not Applicable,2018-08-19,,2026-12-01
+EMP0025,Male,42,Sales,Manager,1225000,2.5,No,Active,Not Applicable,Not Applicable,2024-06-06,,2026-12-01
+EMP0026,Male,41,Finance,Junior,553000,0.5,No,Active,Not Applicable,Not Applicable,2026-05-21,,2026-12-01
+EMP0027,Female,29,Human Resources,Entry,263000,3.1,No,Active,Not Applicable,Not Applicable,2023-10-26,,2026-12-01
+EMP0028,Male,35,Operations,Senior,921000,4.4,No,Active,Not Applicable,Not Applicable,2022-06-24,,2026-12-01
+EMP0029,Male,43,Operations,Entry,329000,3.9,No,Active,Not Applicable,Not Applicable,2023-01-07,,2026-12-01
+EMP0030,Female,48,Technology,Entry,351000,2.7,No,Active,Not Applicable,Not Applicable,2024-03-04,,2026-12-01
+EMP0031,Female,27,Operations,Senior,1031000,5.1,No,Active,Not Applicable,Not Applicable,2021-11-05,,2026-12-01
+EMP0032,Female,35,Technology,Mid-Level,700000,5.1,No,Active,Not Applicable,Not Applicable,2021-10-31,,2026-12-01
+EMP0033,Male,27,Sales,Senior,1020000,0.8,Yes,Exited,Involuntary,Career Growth,2025-12-04,2026-09-06,2026-12-01
+EMP0034,Female,42,Finance,Mid-Level,799000,5.3,No,Active,Not Applicable,Not Applicable,2021-08-19,,2026-12-01
+EMP0035,Male,35,Technology,Entry,347000,3.0,No,Active,Not Applicable,Not Applicable,2023-12-09,,2026-12-01
+EMP0036,Male,27,Marketing,Senior,937000,5.0,Yes,Exited,Involuntary,Career Growth,2020-07-08,2025-07-23,2026-12-01
+EMP0037,Female,33,Operations,Mid-Level,688000,7.6,No,Active,Not Applicable,Not Applicable,2019-05-08,,2026-12-01
+EMP0038,Female,33,Finance,Senior,1029000,6.1,No,Active,Not Applicable,Not Applicable,2020-10-28,,2026-12-01
+EMP0039,Male,49,Technology,Entry,339000,4.8,No,Active,Not Applicable,Not Applicable,2022-01-30,,2026-12-01
+EMP0040,Female,32,Operations,Manager,1142000,6.0,No,Active,Not Applicable,Not Applicable,2020-11-28,,2026-12-01
+EMP0041,Female,32,Technology,Entry,350000,8.3,No,Active,Not Applicable,Not Applicable,2018-08-02,,2026-12-01
+EMP0042,Female,37,Sales,Mid-Level,726000,0.7,No,Active,Not Applicable,Not Applicable,2026-03-25,,2026-12-01
+EMP0043,Female,57,Technology,Junior,549000,4.0,Yes,Exited,Voluntary,Compensation,2017-06-05,2021-06-04,2026-12-01
+EMP0044,Male,36,Technology,Manager,1391000,8.4,No,Active,Not Applicable,Not Applicable,2018-07-11,,2026-12-01
+EMP0045,Male,36,Marketing,Mid-Level,695000,8.5,No,Active,Not Applicable,Not Applicable,2018-06-18,,2026-12-01
+EMP0046,Male,46,Human Resources,Mid-Level,588000,6.9,No,Active,Not Applicable,Not Applicable,2020-01-04,,2026-12-01
+EMP0047,Male,37,Technology,Junior,520000,6.5,No,Active,Not Applicable,Not Applicable,2020-06-19,,2026-12-01
+EMP0048,Female,26,Finance,Junior,552000,6.8,No,Active,Not Applicable,Not Applicable,2020-02-28,,2026-12-01
+EMP0049,Male,48,Finance,Mid-Level,770000,9.2,No,Active,Not Applicable,Not Applicable,2017-09-30,,2026-12-01
+EMP0050,Female,42,Sales,Junior,480000,4.4,Yes,Exited,Voluntary,Work-Life Balance,2021-10-22,2026-03-21,2026-12-01
+EMP0051,Female,21,Sales,Entry,364000,1.8,No,Active,Not Applicable,Not Applicable,2025-02-01,,2026-12-01
+EMP0052,Male,26,Operations,Junior,444000,4.2,Yes,Exited,Voluntary,Career Growth,2018-11-18,2023-02-07,2026-12-01
+EMP0053,Male,36,Sales,Senior,1041000,6.2,No,Active,Not Applicable,Not Applicable,2020-09-11,,2026-12-01
+EMP0054,Male,39,Sales,Entry,289000,5.0,No,Active,Not Applicable,Not Applicable,2021-12-15,,2026-12-01
+EMP0055,Male,43,Operations,Senior,980000,6.6,No,Active,Not Applicable,Not Applicable,2020-04-15,,2026-12-01
+EMP0056,Female,33,Finance,Entry,391000,5.6,No,Active,Not Applicable,Not Applicable,2021-04-19,,2026-12-01
+EMP0057,Male,27,Sales,Senior,959000,4.5,No,Active,Not Applicable,Not Applicable,2022-06-13,,2026-12-01
+EMP0058,Male,41,Marketing,Entry,348000,5.6,Yes,Exited,Voluntary,Work-Life Balance,2018-02-15,2023-10-04,2026-12-01
+EMP0059,Male,21,Technology,Junior,533000,3.3,No,Active,Not Applicable,Not Applicable,2023-08-27,,2026-12-01
+EMP0060,Male,23,Marketing,Manager,1424000,4.5,No,Active,Not Applicable,Not Applicable,2022-05-29,,2026-12-01
+EMP0061,Female,35,Operations,Entry,341000,8.6,No,Active,Not Applicable,Not Applicable,2018-04-08,,2026-12-01
+EMP0062,Male,41,Technology,Manager,1622000,0.1,Yes,Exited,Voluntary,Career Growth,2026-06-20,2026-07-20,2026-12-01
+EMP0063,Female,21,Operations,Entry,333000,0.2,No,Active,Not Applicable,Not Applicable,2026-09-13,,2026-12-01
+EMP0064,Male,45,Operations,Entry,284000,1.3,No,Active,Not Applicable,Not Applicable,2025-08-20,,2026-12-01
+EMP0065,Male,27,Operations,Entry,328000,0.1,Yes,Exited,Involuntary,Management,2025-07-11,2025-08-17,2026-12-01
+EMP0066,Female,26,Sales,Entry,358000,2.8,No,Active,Not Applicable,Not Applicable,2024-02-03,,2026-12-01
+EMP0067,Female,30,Technology,Manager,1540000,5.5,No,Active,Not Applicable,Not Applicable,2021-06-01,,2026-12-01
+EMP0068,Female,45,Sales,Junior,466000,7.9,No,Active,Not Applicable,Not Applicable,2019-01-18,,2026-12-01
+EMP0069,Male,37,Sales,Mid-Level,643000,4.4,Yes,Exited,Voluntary,Career Growth,2017-10-09,2022-02-24,2026-12-01
+EMP0070,Female,37,Finance,Mid-Level,696000,0.7,Yes,Exited,Voluntary,Work-Life Balance,2025-03-31,2025-12-23,2026-12-01
+EMP0071,Female,49,Technology,Junior,549000,3.6,No,Active,Not Applicable,Not Applicable,2023-04-22,,2026-12-01
+EMP0072,Male,39,Sales,Senior,977000,5.7,No,Active,Not Applicable,Not Applicable,2021-03-11,,2026-12-01
+EMP0073,Female,36,Sales,Senior,1063000,1.4,No,Active,Not Applicable,Not Applicable,2025-06-29,,2026-12-01
+EMP0074,Male,37,Human Resources,Senior,886000,9.2,No,Active,Not Applicable,Not Applicable,2017-09-13,,2026-12-01
+EMP0075,Male,37,Technology,Junior,515000,5.0,No,Active,Not Applicable,Not Applicable,2021-12-17,,2026-12-01
+EMP0076,Female,21,Operations,Senior,885000,0.5,Yes,Exited,Voluntary,Career Growth,2025-01-19,2025-07-24,2026-12-01
+EMP0077,Non-binary,37,Marketing,Junior,470000,6.1,No,Active,Not Applicable,Not Applicable,2020-11-05,,2026-12-01
+EMP0078,Male,33,Finance,Junior,497000,4.8,No,Active,Not Applicable,Not Applicable,2022-03-02,,2026-12-01
+EMP0079,Non-binary,26,Operations,Senior,1036000,0.9,Yes,Exited,Voluntary,Compensation,2025-02-22,2026-01-28,2026-12-01
+EMP0080,Female,47,Operations,Entry,282000,4.6,No,Active,Not Applicable,Not Applicable,2022-05-07,,2026-12-01
+EMP0081,Female,39,Technology,Mid-Level,796000,3.6,Yes,Exited,Involuntary,Career Growth,2019-08-24,2023-04-10,2026-12-01
+EMP0082,Male,32,Sales,Senior,851000,7.3,No,Active,Not Applicable,Not Applicable,2019-08-18,,2026-12-01
+EMP0083,Male,38,Finance,Senior,1139000,3.8,No,Active,Not Applicable,Not Applicable,2023-02-24,,2026-12-01
+EMP0084,Male,26,Marketing,Junior,447000,4.6,Yes,Exited,Involuntary,Compensation,2018-06-02,2022-12-22,2026-12-01
+EMP0085,Female,41,Sales,Entry,284000,6.1,No,Active,Not Applicable,Not Applicable,2020-10-11,,2026-12-01
+EMP0086,Male,33,Finance,Junior,520000,9.3,No,Active,Not Applicable,Not Applicable,2017-08-21,,2026-12-01
+EMP0087,Male,44,Marketing,Senior,1046000,5.2,No,Active,Not Applicable,Not Applicable,2021-09-09,,2026-12-01
+EMP0088,Male,40,Operations,Senior,901000,7.2,No,Active,Not Applicable,Not Applicable,2019-09-02,,2026-12-01
+EMP0089,Male,24,Sales,Junior,485000,9.7,No,Active,Not Applicable,Not Applicable,2017-03-20,,2026-12-01
+EMP0090,Female,31,Technology,Mid-Level,879000,7.5,No,Active,Not Applicable,Not Applicable,2019-05-20,,2026-12-01
+EMP0091,Female,29,Marketing,Entry,323000,5.5,No,Active,Not Applicable,Not Applicable,2021-06-10,,2026-12-01
+EMP0092,Female,21,Operations,Entry,276000,8.0,No,Active,Not Applicable,Not Applicable,2018-11-14,,2026-12-01
+EMP0093,Male,28,Sales,Senior,1041000,3.9,No,Active,Not Applicable,Not Applicable,2023-01-01,,2026-12-01
+EMP0094,Male,34,Sales,Mid-Level,691000,0.5,Yes,Exited,Voluntary,Personal Reasons,2026-04-10,2026-10-13,2026-12-01
+EMP0095,Male,47,Technology,Senior,1077000,4.1,No,Active,Not Applicable,Not Applicable,2022-10-23,,2026-12-01
+EMP0096,Female,32,Finance,Entry,312000,6.8,No,Active,Not Applicable,Not Applicable,2020-02-13,,2026-12-01
+EMP0097,Non-binary,35,Operations,Junior,392000,3.5,No,Active,Not Applicable,Not Applicable,2023-05-24,,2026-12-01
+EMP0098,Male,21,Marketing,Junior,497000,1.2,Yes,Exited,Voluntary,Compensation,2024-08-06,2025-10-16,2026-12-01
+EMP0099,Female,27,Technology,Mid-Level,746000,4.6,No,Active,Not Applicable,Not Applicable,2022-05-02,,2026-12-01
+EMP0100,Male,31,Operations,Senior,851000,4.3,No,Active,Not Applicable,Not Applicable,2022-08-15,,2026-12-01
+EMP0101,Male,21,Marketing,Mid-Level,673000,0.4,No,Active,Not Applicable,Not Applicable,2026-07-05,,2026-12-01
+EMP0102,Female,53,Finance,Mid-Level,768000,3.1,No,Active,Not Applicable,Not Applicable,2023-10-24,,2026-12-01
+EMP0103,Male,44,Finance,Mid-Level,772000,6.8,No,Active,Not Applicable,Not Applicable,2020-02-25,,2026-12-01
+EMP0104,Male,46,Technology,Mid-Level,873000,9.0,No,Active,Not Applicable,Not Applicable,2017-11-18,,2026-12-01
+EMP0105,Female,21,Finance,Entry,308000,0.2,Yes,Exited,Voluntary,Compensation,2026-04-02,2026-06-23,2026-12-01
+EMP0106,Female,26,Finance,Junior,436000,9.0,No,Active,Not Applicable,Not Applicable,2017-12-05,,2026-12-01
+EMP0107,Female,39,Finance,Entry,315000,7.0,No,Active,Not Applicable,Not Applicable,2019-11-22,,2026-12-01
+EMP0108,Male,24,Technology,Junior,529000,5.6,No,Active,Not Applicable,Not Applicable,2021-05-03,,2026-12-01
+EMP0109,Female,21,Technology,Mid-Level,816000,7.8,No,Active,Not Applicable,Not Applicable,2019-01-30,,2026-12-01
+EMP0110,Male,25,Finance,Mid-Level,753000,0.4,Yes,Exited,Involuntary,Career Growth,2024-11-15,2025-04-01,2026-12-01
+EMP0111,Female,40,Technology,Entry,396000,4.8,No,Active,Not Applicable,Not Applicable,2022-01-29,,2026-12-01
+EMP0112,Male,35,Sales,Senior,995000,2.5,No,Active,Not Applicable,Not Applicable,2024-05-18,,2026-12-01
+EMP0113,Male,34,Operations,Manager,1238000,9.7,No,Active,Not Applicable,Not Applicable,2017-03-27,,2026-12-01
+EMP0114,Male,41,Finance,Senior,1069000,6.1,No,Active,Not Applicable,Not Applicable,2020-10-27,,2026-12-01
+EMP0115,Female,39,Finance,Entry,336000,3.9,No,Active,Not Applicable,Not Applicable,2022-12-26,,2026-12-01
+EMP0116,Male,48,Sales,Junior,504000,0.4,No,Active,Not Applicable,Not Applicable,2026-07-26,,2026-12-01
+EMP0117,Female,25,Technology,Entry,384000,1.3,Yes,Exited,Involuntary,Career Growth,2025-07-24,2026-11-28,2026-12-01
+EMP0118,Female,36,Sales,Senior,974000,1.8,No,Active,Not Applicable,Not Applicable,2025-02-16,,2026-12-01
+EMP0119,Male,38,Technology,Mid-Level,848000,0.4,Yes,Exited,Involuntary,Career Growth,2020-08-22,2021-01-16,2026-12-01
+EMP0120,Male,25,Technology,Junior,564000,6.0,No,Active,Not Applicable,Not Applicable,2020-11-24,,2026-12-01
+EMP0121,Male,24,Sales,Junior,459000,9.4,No,Active,Not Applicable,Not Applicable,2017-06-27,,2026-12-01
+EMP0122,Female,29,Human Resources,Senior,862000,0.3,No,Active,Not Applicable,Not Applicable,2026-08-19,,2026-12-01
+EMP0123,Male,30,Technology,Entry,420000,9.8,No,Active,Not Applicable,Not Applicable,2017-02-01,,2026-12-01
+EMP0124,Male,34,Human Resources,Junior,422000,9.1,No,Active,Not Applicable,Not Applicable,2017-10-13,,2026-12-01
+EMP0125,Male,46,Operations,Entry,342000,7.0,No,Active,Not Applicable,Not Applicable,2019-11-17,,2026-12-01
+EMP0126,Female,49,Technology,Entry,432000,8.7,No,Active,Not Applicable,Not Applicable,2018-03-31,,2026-12-01
+EMP0127,Male,35,Sales,Junior,470000,5.8,No,Active,Not Applicable,Not Applicable,2021-02-19,,2026-12-01
+EMP0128,Male,30,Sales,Entry,314000,5.9,No,Active,Not Applicable,Not Applicable,2021-01-16,,2026-12-01
+EMP0129,Female,37,Technology,Junior,604000,1.8,Yes,Exited,Involuntary,Management,2019-08-10,2021-06-13,2026-12-01
+EMP0130,Female,23,Technology,Mid-Level,772000,1.3,Yes,Exited,Involuntary,Work-Life Balance,2022-04-14,2023-07-19,2026-12-01
+EMP0131,Male,21,Sales,Junior,432000,3.2,No,Active,Not Applicable,Not Applicable,2023-09-06,,2026-12-01
+EMP0132,Non-binary,25,Marketing,Manager,1146000,7.7,No,Active,Not Applicable,Not Applicable,2019-03-28,,2026-12-01
+EMP0133,Male,21,Finance,Senior,1074000,4.1,No,Active,Not Applicable,Not Applicable,2022-10-18,,2026-12-01
+EMP0134,Female,42,Technology,Mid-Level,827000,5.5,No,Active,Not Applicable,Not Applicable,2021-06-03,,2026-12-01
+EMP0135,Female,35,Finance,Senior,960000,6.1,No,Active,Not Applicable,Not Applicable,2020-10-27,,2026-12-01
+EMP0136,Female,35,Operations,Senior,838000,9.4,No,Active,Not Applicable,Not Applicable,2017-07-01,,2026-12-01
+EMP0137,Female,42,Finance,Senior,1145000,7.5,No,Active,Not Applicable,Not Applicable,2019-05-30,,2026-12-01
+EMP0138,Female,31,Technology,Manager,1718000,3.5,No,Active,Not Applicable,Not Applicable,2023-06-02,,2026-12-01
+EMP0139,Male,33,Human Resources,Mid-Level,596000,3.7,No,Active,Not Applicable,Not Applicable,2023-03-15,,2026-12-01
+EMP0140,Male,47,Marketing,Entry,323000,0.3,Yes,Exited,Voluntary,Career Growth,2025-06-17,2025-10-07,2026-12-01
+EMP0141,Female,38,Marketing,Mid-Level,629000,2.7,No,Active,Not Applicable,Not Applicable,2024-04-07,,2026-12-01
+EMP0142,Non-binary,37,Technology,Senior,1128000,8.4,No,Active,Not Applicable,Not Applicable,2018-07-04,,2026-12-01
+EMP0143,Female,45,Finance,Senior,1075000,1.7,No,Active,Not Applicable,Not Applicable,2025-04-02,,2026-12-01
+EMP0144,Female,35,Operations,Junior,450000,7.6,No,Active,Not Applicable,Not Applicable,2019-05-06,,2026-12-01
+EMP0145,Female,41,Technology,Entry,348000,0.2,No,Active,Not Applicable,Not Applicable,2026-09-24,,2026-12-01
+EMP0146,Male,26,Finance,Mid-Level,705000,3.1,No,Active,Not Applicable,Not Applicable,2023-10-11,,2026-12-01
+EMP0147,Male,22,Human Resources,Entry,313000,6.7,No,Active,Not Applicable,Not Applicable,2020-04-07,,2026-12-01
+EMP0148,Male,37,Technology,Senior,1287000,4.6,No,Active,Not Applicable,Not Applicable,2022-04-21,,2026-12-01
+EMP0149,Male,48,Finance,Senior,1015000,5.4,No,Active,Not Applicable,Not Applicable,2021-07-13,,2026-12-01
+EMP0150,Male,35,Sales,Junior,475000,4.1,No,Active,Not Applicable,Not Applicable,2022-10-18,,2026-12-01
+EMP0151,Female,37,Finance,Mid-Level,742000,3.5,No,Active,Not Applicable,Not Applicable,2023-05-22,,2026-12-01
+EMP0152,Female,46,Technology,Senior,1247000,7.5,No,Active,Not Applicable,Not Applicable,2019-05-16,,2026-12-01
+EMP0153,Female,31,Technology,Junior,564000,2.6,No,Active,Not Applicable,Not Applicable,2024-04-30,,2026-12-01
+EMP0154,Male,21,Technology,Manager,1603000,7.5,No,Active,Not Applicable,Not Applicable,2019-06-05,,2026-12-01
+EMP0155,Non-binary,36,Finance,Mid-Level,622000,2.7,No,Active,Not Applicable,Not Applicable,2024-03-31,,2026-12-01
+EMP0156,Male,30,Operations,Manager,1372000,3.4,No,Active,Not Applicable,Not Applicable,2023-07-13,,2026-12-01
+EMP0157,Male,28,Human Resources,Junior,466000,3.3,No,Active,Not Applicable,Not Applicable,2023-08-03,,2026-12-01
+EMP0158,Non-binary,24,Operations,Senior,980000,1.2,No,Active,Not Applicable,Not Applicable,2025-09-20,,2026-12-01
+EMP0159,Male,37,Technology,Junior,551000,4.9,No,Active,Not Applicable,Not Applicable,2022-01-11,,2026-12-01
+EMP0160,Male,43,Technology,Entry,333000,0.5,No,Active,Not Applicable,Not Applicable,2026-05-15,,2026-12-01
+EMP0161,Female,32,Operations,Entry,300000,3.5,No,Active,Not Applicable,Not Applicable,2023-06-14,,2026-12-01
+EMP0162,Female,45,Technology,Mid-Level,868000,3.0,Yes,Exited,Voluntary,Career Growth,2023-11-28,2026-11-11,2026-12-01
+EMP0163,Male,31,Technology,Entry,417000,5.8,No,Active,Not Applicable,Not Applicable,2021-02-04,,2026-12-01
+EMP0164,Male,40,Human Resources,Mid-Level,686000,1.9,No,Active,Not Applicable,Not Applicable,2025-01-07,,2026-12-01
+EMP0165,Female,38,Human Resources,Manager,1155000,3.1,No,Active,Not Applicable,Not Applicable,2023-11-01,,2026-12-01
+EMP0166,Male,25,Technology,Senior,1238000,4.7,No,Active,Not Applicable,Not Applicable,2022-03-22,,2026-12-01
+EMP0167,Female,46,Finance,Senior,1039000,2.3,No,Active,Not Applicable,Not Applicable,2024-07-28,,2026-12-01
+EMP0168,Female,31,Operations,Mid-Level,555000,2.1,Yes,Exited,Voluntary,Compensation,2017-12-23,2020-01-25,2026-12-01
+EMP0169,Male,48,Technology,Entry,347000,0.2,No,Active,Not Applicable,Not Applicable,2026-10-01,,2026-12-01
+EMP0170,Male,29,Operations,Entry,300000,5.5,No,Active,Not Applicable,Not Applicable,2021-05-23,,2026-12-01
+EMP0171,Male,34,Operations,Mid-Level,605000,7.4,No,Active,Not Applicable,Not Applicable,2019-07-03,,2026-12-01
+EMP0172,Male,40,Technology,Entry,350000,1.8,No,Active,Not Applicable,Not Applicable,2025-02-27,,2026-12-01
+EMP0173,Non-binary,36,Finance,Mid-Level,703000,1.9,No,Active,Not Applicable,Not Applicable,2025-01-11,,2026-12-01
+EMP0174,Non-binary,21,Operations,Entry,286000,4.8,No,Active,Not Applicable,Not Applicable,2022-02-07,,2026-12-01
+EMP0175,Male,27,Operations,Senior,967000,3.5,Yes,Exited,Voluntary,Work-Life Balance,2020-04-21,2023-11-07,2026-12-01
+EMP0176,Female,33,Technology,Senior,1156000,0.6,No,Active,Not Applicable,Not Applicable,2026-04-08,,2026-12-01
+EMP0177,Male,23,Technology,Mid-Level,815000,0.6,Yes,Exited,Involuntary,Career Growth,2018-06-16,2019-02-03,2026-12-01
+EMP0178,Female,33,Sales,Mid-Level,656000,7.9,Yes,Exited,Voluntary,Career Growth,2018-06-29,2026-05-19,2026-12-01
+EMP0179,Male,46,Technology,Entry,353000,0.6,Yes,Exited,Involuntary,Career Growth,2025-09-22,2026-04-11,2026-12-01
+EMP0180,Female,27,Finance,Junior,462000,9.3,No,Active,Not Applicable,Not Applicable,2017-08-14,,2026-12-01
+EMP0181,Male,21,Operations,Entry,277000,6.2,No,Active,Not Applicable,Not Applicable,2020-10-02,,2026-12-01
+EMP0182,Male,34,Technology,Senior,1146000,1.6,Yes,Exited,Voluntary,Compensation,2025-05-06,2026-11-30,2026-12-01
+EMP0183,Male,39,Marketing,Entry,359000,3.4,No,Active,Not Applicable,Not Applicable,2023-07-20,,2026-12-01
+EMP0184,Female,37,Marketing,Mid-Level,583000,5.1,No,Active,Not Applicable,Not Applicable,2021-11-07,,2026-12-01
+EMP0185,Female,44,Technology,Mid-Level,749000,6.7,No,Active,Not Applicable,Not Applicable,2020-03-14,,2026-12-01
+EMP0186,Male,21,Sales,Junior,436000,4.2,No,Active,Not Applicable,Not Applicable,2022-09-26,,2026-12-01
+EMP0187,Male,36,Sales,Mid-Level,628000,9.7,No,Active,Not Applicable,Not Applicable,2017-03-20,,2026-12-01
+EMP0188,Female,42,Technology,Junior,498000,3.6,No,Active,Not Applicable,Not Applicable,2023-05-10,,2026-12-01
+EMP0189,Female,27,Operations,Manager,1286000,0.8,Yes,Exited,Voluntary,Personal Reasons,2025-09-22,2026-07-20,2026-12-01
+EMP0190,Male,34,Marketing,Entry,334000,5.2,Yes,Exited,Involuntary,Management,2017-10-10,2022-12-15,2026-12-01
+EMP0191,Male,34,Human Resources,Senior,847000,8.8,No,Active,Not Applicable,Not Applicable,2018-02-05,,2026-12-01
+EMP0192,Female,30,Sales,Senior,963000,8.8,No,Active,Not Applicable,Not Applicable,2018-02-12,,2026-12-01
+EMP0193,Male,29,Marketing,Entry,326000,9.6,No,Active,Not Applicable,Not Applicable,2017-04-18,,2026-12-01
+EMP0194,Male,40,Technology,Mid-Level,878000,8.8,No,Active,Not Applicable,Not Applicable,2018-02-14,,2026-12-01
+EMP0195,Female,31,Finance,Entry,378000,2.3,No,Active,Not Applicable,Not Applicable,2024-07-30,,2026-12-01
+EMP0196,Male,32,Finance,Mid-Level,706000,8.4,No,Active,Not Applicable,Not Applicable,2018-07-09,,2026-12-01
+EMP0197,Male,34,Technology,Mid-Level,683000,5.9,No,Active,Not Applicable,Not Applicable,2021-01-15,,2026-12-01
+EMP0198,Female,40,Technology,Junior,481000,4.7,No,Active,Not Applicable,Not Applicable,2022-03-20,,2026-12-01
+EMP0199,Male,49,Finance,Entry,365000,9.9,No,Active,Not Applicable,Not Applicable,2017-01-06,,2026-12-01
+EMP0200,Female,38,Finance,Mid-Level,806000,8.7,No,Active,Not Applicable,Not Applicable,2018-03-10,,2026-12-01
+EMP0201,Male,41,Technology,Senior,1000000,3.2,No,Active,Not Applicable,Not Applicable,2023-09-12,,2026-12-01
+EMP0202,Female,49,Technology,Entry,387000,9.4,No,Active,Not Applicable,Not Applicable,2017-07-22,,2026-12-01
+EMP0203,Female,31,Sales,Entry,365000,1.0,Yes,Exited,Involuntary,Compensation,2023-12-01,2024-11-26,2026-12-01
+EMP0204,Male,42,Technology,Senior,1282000,6.2,No,Active,Not Applicable,Not Applicable,2020-09-01,,2026-12-01
+EMP0205,Male,38,Technology,Mid-Level,861000,8.4,No,Active,Not Applicable,Not Applicable,2018-06-23,,2026-12-01
+EMP0206,Male,31,Sales,Junior,440000,0.9,Yes,Exited,Voluntary,Career Growth,2024-11-02,2025-09-13,2026-12-01
+EMP0207,Male,46,Finance,Entry,319000,8.6,No,Active,Not Applicable,Not Applicable,2018-04-19,,2026-12-01
+EMP0208,Male,39,Technology,Manager,1448000,0.8,Yes,Exited,Voluntary,Career Growth,2024-09-24,2025-07-24,2026-12-01
+EMP0209,Male,39,Sales,Mid-Level,607000,1.7,No,Active,Not Applicable,Not Applicable,2025-03-30,,2026-12-01
+EMP0210,Male,44,Sales,Junior,407000,4.8,No,Active,Not Applicable,Not Applicable,2022-02-11,,2026-12-01
+EMP0211,Female,32,Marketing,Mid-Level,592000,2.4,No,Active,Not Applicable,Not Applicable,2024-07-13,,2026-12-01
+EMP0212,Male,41,Sales,Junior,484000,9.0,No,Active,Not Applicable,Not Applicable,2017-11-18,,2026-12-01
+EMP0213,Female,21,Technology,Mid-Level,780000,1.8,No,Active,Not Applicable,Not Applicable,2025-02-03,,2026-12-01
+EMP0214,Male,43,Marketing,Junior,396000,7.4,No,Active,Not Applicable,Not Applicable,2019-07-17,,2026-12-01
+EMP0215,Female,53,Sales,Mid-Level,729000,6.0,No,Active,Not Applicable,Not Applicable,2020-12-04,,2026-12-01
+EMP0216,Male,33,Technology,Senior,1116000,4.6,No,Active,Not Applicable,Not Applicable,2022-04-09,,2026-12-01
+EMP0217,Female,37,Sales,Mid-Level,741000,6.4,No,Active,Not Applicable,Not Applicable,2020-06-25,,2026-12-01
+EMP0218,Male,34,Finance,Senior,1030000,5.4,No,Active,Not Applicable,Not Applicable,2021-07-09,,2026-12-01
+EMP0219,Female,34,Technology,Senior,1257000,2.3,No,Active,Not Applicable,Not Applicable,2024-08-20,,2026-12-01
+EMP0220,Male,31,Technology,Entry,362000,3.4,No,Active,Not Applicable,Not Applicable,2023-07-13,,2026-12-01
+EMP0221,Male,28,Operations,Junior,431000,2.1,Yes,Exited,Voluntary,Compensation,2021-07-20,2023-09-09,2026-12-01
+EMP0222,Male,31,Human Resources,Mid-Level,653000,2.9,No,Active,Not Applicable,Not Applicable,2024-01-25,,2026-12-01
+EMP0223,Male,29,Operations,Junior,418000,1.9,No,Active,Not Applicable,Not Applicable,2024-12-19,,2026-12-01
+EMP0224,Female,34,Finance,Junior,463000,0.1,Yes,Exited,Voluntary,Compensation,2025-01-07,2025-02-15,2026-12-01
+EMP0225,Male,28,Technology,Mid-Level,808000,4.5,No,Active,Not Applicable,Not Applicable,2022-06-10,,2026-12-01
+EMP0226,Male,32,Marketing,Senior,1018000,1.7,Yes,Exited,Voluntary,Career Growth,2023-03-24,2024-12-20,2026-12-01
+EMP0227,Female,36,Human Resources,Mid-Level,661000,9.9,No,Active,Not Applicable,Not Applicable,2017-01-10,,2026-12-01
+EMP0228,Male,27,Operations,Senior,1011000,1.2,No,Active,Not Applicable,Not Applicable,2025-09-07,,2026-12-01
+EMP0229,Female,45,Finance,Manager,1366000,9.9,No,Active,Not Applicable,Not Applicable,2016-12-23,,2026-12-01
+EMP0230,Female,28,Technology,Manager,1517000,5.6,No,Active,Not Applicable,Not Applicable,2021-04-12,,2026-12-01
+EMP0231,Female,40,Sales,Senior,904000,9.2,No,Active,Not Applicable,Not Applicable,2017-09-12,,2026-12-01
+EMP0232,Male,26,Sales,Junior,513000,9.1,No,Active,Not Applicable,Not Applicable,2017-10-11,,2026-12-01
+EMP0233,Female,34,Finance,Senior,1117000,5.9,No,Active,Not Applicable,Not Applicable,2021-01-24,,2026-12-01
+EMP0234,Female,42,Technology,Manager,1366000,3.9,No,Active,Not Applicable,Not Applicable,2023-01-13,,2026-12-01
+EMP0235,Male,28,Human Resources,Junior,448000,0.7,Yes,Exited,Voluntary,Career Growth,2025-03-21,2025-11-25,2026-12-01
+EMP0236,Male,33,Human Resources,Mid-Level,685000,1.8,No,Active,Not Applicable,Not Applicable,2025-02-18,,2026-12-01
+EMP0237,Female,25,Marketing,Senior,844000,4.2,No,Active,Not Applicable,Not Applicable,2022-09-15,,2026-12-01
+EMP0238,Female,45,Technology,Junior,581000,2.2,No,Active,Not Applicable,Not Applicable,2024-09-02,,2026-12-01
+EMP0239,Female,34,Technology,Entry,429000,9.1,No,Active,Not Applicable,Not Applicable,2017-10-31,,2026-12-01
+EMP0240,Male,37,Technology,Entry,349000,7.9,No,Active,Not Applicable,Not Applicable,2019-01-09,,2026-12-01
+EMP0241,Male,43,Technology,Senior,1055000,5.5,Yes,Exited,Voluntary,Compensation,2020-06-21,2026-01-06,2026-12-01
+EMP0242,Female,36,Operations,Manager,1330000,8.7,No,Active,Not Applicable,Not Applicable,2018-03-24,,2026-12-01
+EMP0243,Male,22,Operations,Senior,977000,1.9,Yes,Exited,Voluntary,Career Growth,2020-08-25,2022-07-06,2026-12-01
+EMP0244,Male,33,Human Resources,Senior,985000,8.0,No,Active,Not Applicable,Not Applicable,2018-11-28,,2026-12-01
+EMP0245,Male,21,Sales,Senior,1082000,2.6,No,Active,Not Applicable,Not Applicable,2024-04-30,,2026-12-01
+EMP0246,Non-binary,25,Marketing,Mid-Level,642000,0.9,Yes,Exited,Involuntary,Compensation,2026-01-20,2026-11-28,2026-12-01
+EMP0247,Male,33,Technology,Manager,1716000,7.8,No,Active,Not Applicable,Not Applicable,2019-02-01,,2026-12-01
+EMP0248,Male,37,Finance,Senior,910000,3.1,No,Active,Not Applicable,Not Applicable,2023-10-17,,2026-12-01
+EMP0249,Male,44,Sales,Entry,312000,7.1,Yes,Exited,Involuntary,Compensation,2018-09-17,2025-10-27,2026-12-01
+EMP0250,Male,33,Technology,Senior,1212000,7.4,No,Active,Not Applicable,Not Applicable,2019-07-14,,2026-12-01
+EMP0251,Male,53,Human Resources,Junior,367000,8.9,No,Active,Not Applicable,Not Applicable,2018-01-18,,2026-12-01
+EMP0252,Male,21,Sales,Mid-Level,656000,1.4,No,Active,Not Applicable,Not Applicable,2025-07-18,,2026-12-01
+EMP0253,Male,29,Technology,Junior,550000,4.6,No,Active,Not Applicable,Not Applicable,2022-05-03,,2026-12-01
+EMP0254,Male,29,Marketing,Junior,408000,0.7,Yes,Exited,Voluntary,Career Growth,2023-11-23,2024-08-06,2026-12-01
+EMP0255,Female,35,Marketing,Senior,965000,1.0,No,Active,Not Applicable,Not Applicable,2025-12-01,,2026-12-01
+EMP0256,Male,32,Operations,Mid-Level,618000,7.8,No,Active,Not Applicable,Not Applicable,2019-02-21,,2026-12-01
+EMP0257,Female,27,Human Resources,Junior,381000,7.6,No,Active,Not Applicable,Not Applicable,2019-05-01,,2026-12-01
+EMP0258,Male,28,Finance,Entry,376000,2.6,No,Active,Not Applicable,Not Applicable,2024-05-01,,2026-12-01
+EMP0259,Male,29,Technology,Junior,549000,2.6,No,Active,Not Applicable,Not Applicable,2024-04-23,,2026-12-01
+EMP0260,Male,26,Sales,Entry,342000,3.0,No,Active,Not Applicable,Not Applicable,2023-11-27,,2026-12-01
+EMP0261,Female,26,Sales,Junior,407000,10.0,No,Active,Not Applicable,Not Applicable,2016-12-18,,2026-12-01
+EMP0262,Female,32,Operations,Mid-Level,670000,2.3,No,Active,Not Applicable,Not Applicable,2024-07-26,,2026-12-01
+EMP0263,Male,36,Human Resources,Mid-Level,612000,6.5,No,Active,Not Applicable,Not Applicable,2020-06-11,,2026-12-01
+EMP0264,Male,21,Technology,Manager,1554000,6.1,No,Active,Not Applicable,Not Applicable,2020-11-01,,2026-12-01
+EMP0265,Male,36,Marketing,Junior,399000,5.9,No,Active,Not Applicable,Not Applicable,2020-12-25,,2026-12-01
+EMP0266,Male,31,Operations,Mid-Level,569000,0.2,No,Active,Not Applicable,Not Applicable,2026-09-30,,2026-12-01
+EMP0267,Male,38,Technology,Mid-Level,760000,3.0,No,Active,Not Applicable,Not Applicable,2023-11-28,,2026-12-01
+EMP0268,Male,34,Marketing,Senior,1070000,7.6,No,Active,Not Applicable,Not Applicable,2019-04-15,,2026-12-01
+EMP0269,Female,35,Technology,Mid-Level,881000,0.2,No,Active,Not Applicable,Not Applicable,2026-09-01,,2026-12-01
+EMP0270,Male,40,Sales,Junior,460000,9.9,No,Active,Not Applicable,Not Applicable,2017-01-07,,2026-12-01
+EMP0271,Female,46,Finance,Manager,1579000,5.9,No,Active,Not Applicable,Not Applicable,2021-01-13,,2026-12-01
+EMP0272,Male,39,Finance,Mid-Level,738000,8.0,No,Active,Not Applicable,Not Applicable,2018-11-27,,2026-12-01
+EMP0273,Female,29,Operations,Entry,283000,5.4,No,Active,Not Applicable,Not Applicable,2021-07-09,,2026-12-01
+EMP0274,Male,25,Technology,Entry,365000,8.5,No,Active,Not Applicable,Not Applicable,2018-05-24,,2026-12-01
+EMP0275,Female,39,Sales,Entry,332000,8.1,No,Active,Not Applicable,Not Applicable,2018-11-03,,2026-12-01
+EMP0276,Male,39,Technology,Junior,478000,0.4,No,Active,Not Applicable,Not Applicable,2026-07-17,,2026-12-01
+EMP0277,Female,32,Operations,Senior,928000,6.9,No,Active,Not Applicable,Not Applicable,2020-01-20,,2026-12-01
+EMP0278,Male,24,Sales,Manager,1317000,1.6,No,Active,Not Applicable,Not Applicable,2025-04-12,,2026-12-01
+EMP0279,Female,21,Human Resources,Entry,287000,3.5,Yes,Exited,Voluntary,Compensation,2022-01-06,2025-07-11,2026-12-01
+EMP0280,Male,22,Sales,Mid-Level,590000,8.7,No,Active,Not Applicable,Not Applicable,2018-04-03,,2026-12-01
+EMP0281,Female,29,Technology,Mid-Level,761000,4.8,No,Active,Not Applicable,Not Applicable,2022-01-31,,2026-12-01
+EMP0282,Male,43,Operations,Manager,1093000,3.1,No,Active,Not Applicable,Not Applicable,2023-10-08,,2026-12-01
+EMP0283,Male,30,Technology,Senior,1280000,9.3,No,Active,Not Applicable,Not Applicable,2017-08-30,,2026-12-01
+EMP0284,Male,44,Technology,Mid-Level,761000,6.4,No,Active,Not Applicable,Not Applicable,2020-06-24,,2026-12-01
+EMP0285,Female,42,Operations,Senior,909000,5.8,No,Active,Not Applicable,Not Applicable,2021-02-18,,2026-12-01
+EMP0286,Male,26,Finance,Junior,451000,3.9,No,Active,Not Applicable,Not Applicable,2023-01-18,,2026-12-01
+EMP0287,Male,23,Marketing,Senior,914000,2.3,No,Active,Not Applicable,Not Applicable,2024-08-05,,2026-12-01
+EMP0288,Male,24,Technology,Junior,567000,6.5,No,Active,Not Applicable,Not Applicable,2020-06-04,,2026-12-01
+EMP0289,Male,27,Technology,Entry,381000,9.9,No,Active,Not Applicable,Not Applicable,2017-01-18,,2026-12-01
+EMP0290,Female,29,Technology,Mid-Level,849000,0.5,No,Active,Not Applicable,Not Applicable,2026-05-29,,2026-12-01
+EMP0291,Female,35,Sales,Mid-Level,597000,4.6,No,Active,Not Applicable,Not Applicable,2022-05-14,,2026-12-01
+EMP0292,Female,36,Sales,Entry,320000,6.9,No,Active,Not Applicable,Not Applicable,2019-12-21,,2026-12-01
+EMP0293,Female,48,Technology,Junior,561000,1.8,Yes,Exited,Voluntary,Career Growth,2022-09-06,2024-06-24,2026-12-01
+EMP0294,Male,34,Finance,Mid-Level,730000,0.2,Yes,Exited,Voluntary,Compensation,2026-08-14,2026-11-02,2026-12-01
+EMP0295,Male,38,Technology,Entry,394000,5.2,No,Active,Not Applicable,Not Applicable,2021-09-09,,2026-12-01
+EMP0296,Male,33,Technology,Manager,1756000,7.4,No,Active,Not Applicable,Not Applicable,2019-07-05,,2026-12-01
+EMP0297,Female,23,Human Resources,Manager,1058000,0.6,No,Active,Not Applicable,Not Applicable,2026-05-03,,2026-12-01
+EMP0298,Female,24,Operations,Manager,1245000,0.1,Yes,Exited,Voluntary,Personal Reasons,2026-07-28,2026-09-08,2026-12-01
+EMP0299,Female,39,Human Resources,Manager,1215000,9.9,No,Active,Not Applicable,Not Applicable,2017-01-19,,2026-12-01
+EMP0300,Male,22,Human Resources,Junior,460000,9.7,No,Active,Not Applicable,Not Applicable,2017-03-17,,2026-12-01
+EMP0301,Non-binary,30,Human Resources,Junior,368000,4.1,No,Active,Not Applicable,Not Applicable,2022-10-16,,2026-12-01
+EMP0302,Female,26,Sales,Junior,439000,4.0,No,Active,Not Applicable,Not Applicable,2022-11-26,,2026-12-01
+EMP0303,Male,23,Sales,Senior,983000,2.8,No,Active,Not Applicable,Not Applicable,2024-02-21,,2026-12-01
+EMP0304,Female,24,Finance,Entry,326000,2.3,No,Active,Not Applicable,Not Applicable,2024-08-26,,2026-12-01
+EMP0305,Male,30,Technology,Mid-Level,822000,4.2,No,Active,Not Applicable,Not Applicable,2022-09-01,,2026-12-01
+EMP0306,Female,37,Finance,Mid-Level,651000,7.2,No,Active,Not Applicable,Not Applicable,2019-09-28,,2026-12-01
+EMP0307,Male,32,Technology,Entry,343000,7.6,No,Active,Not Applicable,Not Applicable,2019-04-16,,2026-12-01
+EMP0308,Female,24,Technology,Junior,523000,2.5,No,Active,Not Applicable,Not Applicable,2024-05-23,,2026-12-01
+EMP0309,Female,37,Finance,Junior,527000,6.1,No,Active,Not Applicable,Not Applicable,2020-11-10,,2026-12-01
+EMP0310,Male,29,Human Resources,Senior,950000,9.9,No,Active,Not Applicable,Not Applicable,2017-01-05,,2026-12-01
+EMP0311,Female,35,Operations,Senior,869000,0.8,Yes,Exited,Voluntary,Personal Reasons,2026-01-31,2026-11-12,2026-12-01
+EMP0312,Male,40,Technology,Senior,1228000,8.1,No,Active,Not Applicable,Not Applicable,2018-11-11,,2026-12-01
+EMP0313,Female,37,Technology,Entry,378000,6.1,No,Active,Not Applicable,Not Applicable,2020-10-31,,2026-12-01
+EMP0314,Female,35,Finance,Junior,545000,9.2,No,Active,Not Applicable,Not Applicable,2017-09-28,,2026-12-01
+EMP0315,Female,35,Human Resources,Mid-Level,551000,4.4,No,Active,Not Applicable,Not Applicable,2022-07-26,,2026-12-01
+EMP0316,Female,43,Sales,Junior,514000,0.2,No,Active,Not Applicable,Not Applicable,2026-09-05,,2026-12-01
+EMP0317,Female,36,Operations,Entry,335000,7.9,No,Active,Not Applicable,Not Applicable,2019-01-15,,2026-12-01
+EMP0318,Male,56,Technology,Mid-Level,824000,2.7,No,Active,Not Applicable,Not Applicable,2024-03-12,,2026-12-01
+EMP0319,Female,35,Operations,Junior,453000,0.3,Yes,Exited,Voluntary,Personal Reasons,2026-03-05,2026-07-09,2026-12-01
+EMP0320,Male,39,Finance,Junior,448000,6.8,Yes,Exited,Involuntary,Compensation,2017-07-17,2024-04-30,2026-12-01
+EMP0321,Male,44,Human Resources,Entry,333000,10.0,No,Active,Not Applicable,Not Applicable,2016-12-04,,2026-12-01
+EMP0322,Female,25,Finance,Junior,453000,5.6,No,Active,Not Applicable,Not Applicable,2021-05-03,,2026-12-01
+EMP0323,Female,39,Sales,Mid-Level,631000,9.0,No,Active,Not Applicable,Not Applicable,2017-12-03,,2026-12-01
+EMP0324,Male,21,Technology,Senior,1028000,8.5,No,Active,Not Applicable,Not Applicable,2018-05-24,,2026-12-01
+EMP0325,Female,27,Human Resources,Junior,393000,3.3,No,Active,Not Applicable,Not Applicable,2023-08-10,,2026-12-01
+EMP0326,Female,34,Technology,Junior,517000,7.0,No,Active,Not Applicable,Not Applicable,2019-12-11,,2026-12-01
+EMP0327,Male,43,Finance,Mid-Level,790000,5.4,No,Active,Not Applicable,Not Applicable,2021-07-04,,2026-12-01
+EMP0328,Female,40,Technology,Manager,1540000,0.3,No,Active,Not Applicable,Not Applicable,2026-07-27,,2026-12-01
+EMP0329,Male,33,Technology,Mid-Level,855000,1.1,No,Active,Not Applicable,Not Applicable,2025-11-03,,2026-12-01
+EMP0330,Male,28,Sales,Senior,845000,0.7,Yes,Exited,Voluntary,Relocation,2025-10-12,2026-06-13,2026-12-01
+EMP0331,Female,24,Finance,Mid-Level,656000,7.0,No,Active,Not Applicable,Not Applicable,2019-12-15,,2026-12-01
+EMP0332,Female,32,Operations,Manager,1323000,1.1,No,Active,Not Applicable,Not Applicable,2025-11-01,,2026-12-01
+EMP0333,Female,29,Finance,Mid-Level,626000,9.0,No,Active,Not Applicable,Not Applicable,2017-12-01,,2026-12-01
+EMP0334,Male,39,Marketing,Mid-Level,636000,0.2,No,Active,Not Applicable,Not Applicable,2026-09-15,,2026-12-01
+EMP0335,Female,43,Human Resources,Senior,1004000,8.3,No,Active,Not Applicable,Not Applicable,2018-08-18,,2026-12-01
+EMP0336,Female,40,Technology,Entry,410000,0.9,No,Active,Not Applicable,Not Applicable,2025-12-24,,2026-12-01
+EMP0337,Female,25,Marketing,Junior,398000,3.0,No,Active,Not Applicable,Not Applicable,2023-11-16,,2026-12-01
+EMP0338,Female,30,Technology,Mid-Level,795000,2.7,No,Active,Not Applicable,Not Applicable,2024-03-03,,2026-12-01
+EMP0339,Female,38,Operations,Mid-Level,688000,8.3,No,Active,Not Applicable,Not Applicable,2018-07-28,,2026-12-01
+EMP0340,Female,43,Technology,Mid-Level,735000,3.8,No,Active,Not Applicable,Not Applicable,2023-02-14,,2026-12-01
+EMP0341,Male,28,Technology,Entry,335000,8.9,No,Active,Not Applicable,Not Applicable,2018-01-08,,2026-12-01
+EMP0342,Male,37,Technology,Senior,1134000,0.7,No,Active,Not Applicable,Not Applicable,2026-03-14,,2026-12-01
+EMP0343,Female,41,Marketing,Entry,316000,1.1,No,Active,Not Applicable,Not Applicable,2025-10-15,,2026-12-01
+EMP0344,Female,37,Sales,Junior,459000,8.9,No,Active,Not Applicable,Not Applicable,2018-01-16,,2026-12-01
+EMP0345,Female,34,Finance,Junior,447000,8.1,No,Active,Not Applicable,Not Applicable,2018-10-30,,2026-12-01
+EMP0346,Male,27,Technology,Junior,489000,1.1,Yes,Exited,Involuntary,Management,2018-03-08,2019-03-31,2026-12-01
+EMP0347,Male,41,Technology,Mid-Level,832000,0.6,No,Active,Not Applicable,Not Applicable,2026-04-16,,2026-12-01
+EMP0348,Male,26,Technology,Junior,494000,5.1,No,Active,Not Applicable,Not Applicable,2021-10-19,,2026-12-01
+EMP0349,Male,34,Sales,Senior,1043000,0.8,Yes,Exited,Voluntary,Compensation,2025-07-15,2026-04-21,2026-12-01
+EMP0350,Male,26,Marketing,Junior,452000,5.6,No,Active,Not Applicable,Not Applicable,2021-04-16,,2026-12-01
+EMP0351,Female,31,Technology,Entry,427000,7.7,No,Active,Not Applicable,Not Applicable,2019-04-03,,2026-12-01
+EMP0352,Female,31,Operations,Mid-Level,555000,1.4,No,Active,Not Applicable,Not Applicable,2025-07-15,,2026-12-01
+EMP0353,Male,32,Sales,Mid-Level,675000,4.8,No,Active,Not Applicable,Not Applicable,2022-02-24,,2026-12-01
+EMP0354,Male,39,Marketing,Junior,478000,3.3,No,Active,Not Applicable,Not Applicable,2023-08-02,,2026-12-01
+EMP0355,Female,36,Technology,Mid-Level,793000,0.7,No,Active,Not Applicable,Not Applicable,2026-03-08,,2026-12-01
+EMP0356,Male,30,Sales,Mid-Level,685000,0.6,No,Active,Not Applicable,Not Applicable,2026-04-09,,2026-12-01
+EMP0357,Male,27,Sales,Entry,305000,8.5,No,Active,Not Applicable,Not Applicable,2018-06-16,,2026-12-01
+EMP0358,Female,47,Sales,Junior,485000,5.3,No,Active,Not Applicable,Not Applicable,2021-07-27,,2026-12-01
+EMP0359,Male,29,Sales,Junior,501000,0.5,No,Active,Not Applicable,Not Applicable,2026-05-27,,2026-12-01
+EMP0360,Female,35,Finance,Entry,339000,7.3,No,Active,Not Applicable,Not Applicable,2019-08-24,,2026-12-01
+EMP0361,Female,22,Human Resources,Junior,456000,8.6,No,Active,Not Applicable,Not Applicable,2018-05-07,,2026-12-01
+EMP0362,Female,21,Operations,Manager,1221000,3.8,Yes,Exited,Voluntary,Personal Reasons,2022-12-26,2026-10-15,2026-12-01
+EMP0363,Female,41,Human Resources,Mid-Level,532000,9.2,No,Active,Not Applicable,Not Applicable,2017-09-05,,2026-12-01
+EMP0364,Male,30,Marketing,Entry,356000,6.6,No,Active,Not Applicable,Not Applicable,2020-04-11,,2026-12-01
+EMP0365,Male,29,Sales,Entry,290000,9.4,No,Active,Not Applicable,Not Applicable,2017-07-17,,2026-12-01
+EMP0366,Female,24,Operations,Mid-Level,579000,3.6,No,Active,Not Applicable,Not Applicable,2023-04-20,,2026-12-01
+EMP0367,Male,30,Finance,Entry,389000,1.8,No,Active,Not Applicable,Not Applicable,2025-02-24,,2026-12-01
+EMP0368,Male,21,Operations,Mid-Level,659000,5.3,No,Active,Not Applicable,Not Applicable,2021-07-30,,2026-12-01
+EMP0369,Male,34,Sales,Entry,326000,0.3,No,Active,Not Applicable,Not Applicable,2026-08-04,,2026-12-01
+EMP0370,Female,34,Finance,Manager,1301000,6.2,No,Active,Not Applicable,Not Applicable,2020-09-13,,2026-12-01
+EMP0371,Male,33,Human Resources,Manager,1145000,3.3,No,Active,Not Applicable,Not Applicable,2023-08-12,,2026-12-01
+EMP0372,Female,42,Technology,Entry,395000,6.2,No,Active,Not Applicable,Not Applicable,2020-09-15,,2026-12-01
+EMP0373,Male,32,Human Resources,Entry,267000,6.8,No,Active,Not Applicable,Not Applicable,2020-02-01,,2026-12-01
+EMP0374,Female,29,Marketing,Senior,1027000,3.8,No,Active,Not Applicable,Not Applicable,2023-02-12,,2026-12-01
+EMP0375,Male,32,Sales,Senior,856000,5.5,No,Active,Not Applicable,Not Applicable,2021-05-24,,2026-12-01
+EMP0376,Male,43,Technology,Entry,378000,1.0,No,Active,Not Applicable,Not Applicable,2025-11-24,,2026-12-01
+EMP0377,Male,42,Operations,Manager,1116000,4.1,No,Active,Not Applicable,Not Applicable,2022-10-19,,2026-12-01
+EMP0378,Male,37,Marketing,Mid-Level,639000,5.4,Yes,Exited,Voluntary,Career Growth,2019-10-26,2025-03-09,2026-12-01
+EMP0379,Male,21,Technology,Senior,1234000,5.4,No,Active,Not Applicable,Not Applicable,2021-07-25,,2026-12-01
+EMP0380,Male,41,Technology,Senior,1236000,5.0,No,Active,Not Applicable,Not Applicable,2021-11-28,,2026-12-01
+EMP0381,Male,47,Operations,Manager,1277000,1.6,No,Active,Not Applicable,Not Applicable,2025-04-15,,2026-12-01
+EMP0382,Female,52,Finance,Entry,350000,4.3,No,Active,Not Applicable,Not Applicable,2022-08-08,,2026-12-01
+EMP0383,Male,27,Sales,Mid-Level,609000,2.6,No,Active,Not Applicable,Not Applicable,2024-04-20,,2026-12-01
+EMP0384,Male,37,Sales,Senior,911000,8.3,No,Active,Not Applicable,Not Applicable,2018-08-31,,2026-12-01
+EMP0385,Male,39,Sales,Senior,1091000,1.9,No,Active,Not Applicable,Not Applicable,2025-01-04,,2026-12-01
+EMP0386,Male,44,Operations,Junior,441000,3.3,Yes,Exited,Voluntary,Relocation,2022-08-16,2025-12-01,2026-12-01
+EMP0387,Female,27,Finance,Senior,1151000,1.8,Yes,Exited,Voluntary,Compensation,2024-07-14,2026-04-26,2026-12-01
+EMP0388,Female,21,Finance,Mid-Level,713000,5.8,No,Active,Not Applicable,Not Applicable,2021-02-07,,2026-12-01
+EMP0389,Male,29,Operations,Senior,1002000,2.8,No,Active,Not Applicable,Not Applicable,2024-01-26,,2026-12-01
+EMP0390,Male,46,Technology,Mid-Level,728000,1.7,No,Active,Not Applicable,Not Applicable,2025-03-30,,2026-12-01
+EMP0391,Female,34,Marketing,Manager,1422000,1.9,No,Active,Not Applicable,Not Applicable,2024-12-28,,2026-12-01
+EMP0392,Female,39,Technology,Mid-Level,785000,1.8,No,Active,Not Applicable,Not Applicable,2025-02-14,,2026-12-01
+EMP0393,Male,46,Operations,Senior,850000,3.6,No,Active,Not Applicable,Not Applicable,2023-04-16,,2026-12-01
+EMP0394,Female,21,Marketing,Senior,876000,1.8,No,Active,Not Applicable,Not Applicable,2025-01-29,,2026-12-01
+EMP0395,Female,26,Marketing,Mid-Level,699000,2.6,No,Active,Not Applicable,Not Applicable,2024-04-12,,2026-12-01
+EMP0396,Male,31,Technology,Entry,372000,3.7,No,Active,Not Applicable,Not Applicable,2023-04-06,,2026-12-01
+EMP0397,Female,40,Technology,Junior,506000,6.0,No,Active,Not Applicable,Not Applicable,2020-12-02,,2026-12-01
+EMP0398,Male,38,Human Resources,Entry,326000,4.7,No,Active,Not Applicable,Not Applicable,2022-03-26,,2026-12-01
+EMP0399,Female,28,Operations,Junior,398000,3.9,Yes,Exited,Voluntary,Career Growth,2019-03-06,2023-01-24,2026-12-01
+EMP0400,Female,33,Operations,Senior,1006000,5.2,No,Active,Not Applicable,Not Applicable,2021-10-02,,2026-12-01
+EMP0401,Male,27,Human Resources,Entry,284000,4.2,Yes,Exited,Voluntary,Compensation,2019-11-21,2024-01-29,2026-12-01
+EMP0402,Non-binary,36,Operations,Senior,1010000,2.1,Yes,Exited,Voluntary,Compensation,2017-06-20,2019-08-09,2026-12-01
+EMP0403,Female,35,Human Resources,Entry,267000,7.6,No,Active,Not Applicable,Not Applicable,2019-05-05,,2026-12-01
+EMP0404,Female,35,Finance,Mid-Level,720000,5.8,No,Active,Not Applicable,Not Applicable,2021-01-25,,2026-12-01
+EMP0405,Female,25,Operations,Manager,1369000,9.4,No,Active,Not Applicable,Not Applicable,2017-07-25,,2026-12-01
+EMP0406,Female,26,Sales,Senior,1092000,0.2,Yes,Exited,Voluntary,Work-Life Balance,2026-08-29,2026-10-30,2026-12-01
+EMP0407,Female,43,Technology,Entry,349000,0.4,No,Active,Not Applicable,Not Applicable,2026-07-16,,2026-12-01
+EMP0408,Female,31,Sales,Mid-Level,622000,0.6,No,Active,Not Applicable,Not Applicable,2026-04-24,,2026-12-01
+EMP0409,Male,37,Finance,Mid-Level,628000,8.8,No,Active,Not Applicable,Not Applicable,2018-02-13,,2026-12-01
+EMP0410,Male,30,Operations,Senior,974000,9.6,No,Active,Not Applicable,Not Applicable,2017-05-11,,2026-12-01
+EMP0411,Male,42,Finance,Mid-Level,740000,9.5,No,Active,Not Applicable,Not Applicable,2017-05-20,,2026-12-01
+EMP0412,Female,30,Finance,Junior,485000,6.5,No,Active,Not Applicable,Not Applicable,2020-05-14,,2026-12-01
+EMP0413,Male,43,Technology,Entry,411000,7.2,No,Active,Not Applicable,Not Applicable,2019-09-08,,2026-12-01
+EMP0414,Male,46,Finance,Senior,1163000,3.9,No,Active,Not Applicable,Not Applicable,2023-01-20,,2026-12-01
+EMP0415,Male,29,Finance,Junior,497000,0.8,Yes,Exited,Voluntary,Compensation,2024-08-23,2025-06-03,2026-12-01
+EMP0416,Male,27,Finance,Entry,362000,4.1,Yes,Exited,Voluntary,Career Growth,2017-12-31,2022-02-15,2026-12-01
+EMP0417,Female,31,Technology,Mid-Level,675000,0.3,Yes,Exited,Voluntary,Work-Life Balance,2025-07-11,2025-10-26,2026-12-01
+EMP0418,Female,36,Human Resources,Manager,1087000,7.1,No,Active,Not Applicable,Not Applicable,2019-10-21,,2026-12-01
+EMP0419,Male,21,Marketing,Manager,1152000,1.4,No,Active,Not Applicable,Not Applicable,2025-07-04,,2026-12-01
+EMP0420,Male,38,Technology,Junior,601000,3.2,No,Active,Not Applicable,Not Applicable,2023-09-25,,2026-12-01
+EMP0421,Male,43,Finance,Entry,390000,1.6,No,Active,Not Applicable,Not Applicable,2025-04-15,,2026-12-01
+EMP0422,Female,29,Sales,Mid-Level,652000,3.4,No,Active,Not Applicable,Not Applicable,2023-07-05,,2026-12-01
+EMP0423,Female,27,Operations,Manager,1089000,0.3,Yes,Exited,Voluntary,Career Growth,2025-03-25,2025-07-03,2026-12-01
+EMP0424,Male,58,Sales,Mid-Level,676000,6.8,No,Active,Not Applicable,Not Applicable,2020-02-16,,2026-12-01
+EMP0425,Male,39,Sales,Mid-Level,628000,7.2,No,Active,Not Applicable,Not Applicable,2019-10-04,,2026-12-01
+EMP0426,Non-binary,23,Technology,Senior,1038000,1.0,No,Active,Not Applicable,Not Applicable,2025-11-28,,2026-12-01
+EMP0427,Female,40,Finance,Manager,1567000,9.3,No,Active,Not Applicable,Not Applicable,2017-08-12,,2026-12-01
+EMP0428,Male,31,Technology,Junior,490000,0.6,Yes,Exited,Voluntary,Personal Reasons,2025-03-30,2025-11-04,2026-12-01
+EMP0429,Female,42,Marketing,Junior,453000,2.6,No,Active,Not Applicable,Not Applicable,2024-04-25,,2026-12-01
+EMP0430,Male,42,Technology,Mid-Level,810000,2.7,No,Active,Not Applicable,Not Applicable,2024-04-05,,2026-12-01
+EMP0431,Male,38,Human Resources,Mid-Level,642000,1.4,No,Active,Not Applicable,Not Applicable,2025-06-29,,2026-12-01
+EMP0432,Female,50,Sales,Mid-Level,584000,1.9,Yes,Exited,Voluntary,Work-Life Balance,2019-06-05,2021-04-18,2026-12-01
+EMP0433,Male,29,Sales,Junior,463000,8.7,No,Active,Not Applicable,Not Applicable,2018-03-26,,2026-12-01
+EMP0434,Female,41,Sales,Entry,353000,5.7,No,Active,Not Applicable,Not Applicable,2021-03-21,,2026-12-01
+EMP0435,Male,45,Technology,Senior,1165000,0.7,Yes,Exited,Voluntary,Management,2021-07-03,2022-03-05,2026-12-01
+EMP0436,Male,47,Operations,Junior,458000,7.3,Yes,Exited,Voluntary,Compensation,2019-03-12,2026-07-10,2026-12-01
+EMP0437,Male,21,Finance,Mid-Level,677000,4.2,No,Active,Not Applicable,Not Applicable,2022-09-04,,2026-12-01
+EMP0438,Male,34,Operations,Senior,810000,0.6,Yes,Exited,Voluntary,Personal Reasons,2025-05-13,2026-01-03,2026-12-01
+EMP0439,Female,42,Sales,Mid-Level,639000,2.4,No,Active,Not Applicable,Not Applicable,2024-06-28,,2026-12-01
+EMP0440,Male,28,Operations,Mid-Level,697000,7.9,No,Active,Not Applicable,Not Applicable,2018-12-30,,2026-12-01
+EMP0441,Male,36,Technology,Mid-Level,778000,2.6,No,Active,Not Applicable,Not Applicable,2024-04-23,,2026-12-01
+EMP0442,Female,36,Technology,Mid-Level,766000,1.5,No,Active,Not Applicable,Not Applicable,2025-05-22,,2026-12-01
+EMP0443,Male,28,Finance,Entry,372000,2.6,No,Active,Not Applicable,Not Applicable,2024-05-08,,2026-12-01
+EMP0444,Male,40,Technology,Mid-Level,855000,0.3,No,Active,Not Applicable,Not Applicable,2026-08-23,,2026-12-01
+EMP0445,Male,32,Sales,Junior,410000,9.1,No,Active,Not Applicable,Not Applicable,2017-11-03,,2026-12-01
+EMP0446,Male,42,Operations,Junior,429000,7.5,No,Active,Not Applicable,Not Applicable,2019-06-05,,2026-12-01
+EMP0447,Male,21,Operations,Manager,1242000,1.5,Yes,Exited,Voluntary,Compensation,2021-05-18,2022-11-27,2026-12-01
+EMP0448,Male,23,Technology,Manager,1665000,1.0,No,Active,Not Applicable,Not Applicable,2025-12-07,,2026-12-01
+EMP0449,Female,37,Sales,Entry,363000,2.9,No,Active,Not Applicable,Not Applicable,2023-12-27,,2026-12-01
+EMP0450,Male,44,Sales,Mid-Level,600000,3.1,No,Active,Not Applicable,Not Applicable,2023-10-15,,2026-12-01
+EMP0451,Female,38,Technology,Junior,515000,7.9,No,Active,Not Applicable,Not Applicable,2018-12-24,,2026-12-01
+EMP0452,Male,33,Technology,Mid-Level,870000,4.6,No,Active,Not Applicable,Not Applicable,2022-04-16,,2026-12-01
+EMP0453,Female,31,Marketing,Mid-Level,691000,4.9,Yes,Exited,Voluntary,Management,2021-02-20,2026-01-09,2026-12-01
+EMP0454,Female,51,Finance,Entry,381000,4.2,No,Active,Not Applicable,Not Applicable,2022-10-07,,2026-12-01
+EMP0455,Male,27,Sales,Entry,333000,6.4,No,Active,Not Applicable,Not Applicable,2020-06-20,,2026-12-01
+EMP0456,Female,25,Technology,Entry,338000,7.9,No,Active,Not Applicable,Not Applicable,2019-01-23,,2026-12-01
+EMP0457,Male,35,Marketing,Mid-Level,664000,9.2,No,Active,Not Applicable,Not Applicable,2017-10-01,,2026-12-01
+EMP0458,Female,49,Technology,Mid-Level,879000,6.6,No,Active,Not Applicable,Not Applicable,2020-04-12,,2026-12-01
+EMP0459,Male,30,Marketing,Senior,911000,0.3,Yes,Exited,Voluntary,Personal Reasons,2020-02-24,2020-06-23,2026-12-01
+EMP0460,Female,36,Human Resources,Entry,317000,5.1,No,Active,Not Applicable,Not Applicable,2021-10-08,,2026-12-01
+EMP0461,Female,29,Technology,Entry,389000,4.9,No,Active,Not Applicable,Not Applicable,2021-12-21,,2026-12-01
+EMP0462,Male,38,Finance,Entry,391000,7.0,No,Active,Not Applicable,Not Applicable,2019-11-16,,2026-12-01
+EMP0463,Male,37,Marketing,Manager,1264000,0.1,Yes,Exited,Voluntary,Career Growth,2025-11-29,2025-12-30,2026-12-01
+EMP0464,Male,38,Finance,Mid-Level,646000,8.5,No,Active,Not Applicable,Not Applicable,2018-05-17,,2026-12-01
+EMP0465,Female,31,Technology,Junior,584000,7.5,No,Active,Not Applicable,Not Applicable,2019-05-28,,2026-12-01
+EMP0466,Female,36,Sales,Mid-Level,606000,3.1,No,Active,Not Applicable,Not Applicable,2023-11-08,,2026-12-01
+EMP0467,Female,32,Finance,Entry,319000,3.0,Yes,Exited,Voluntary,Compensation,2020-05-20,2023-05-12,2026-12-01
+EMP0468,Male,27,Finance,Manager,1349000,9.5,No,Active,Not Applicable,Not Applicable,2017-05-17,,2026-12-01
+EMP0469,Female,42,Human Resources,Senior,881000,1.4,No,Active,Not Applicable,Not Applicable,2025-07-22,,2026-12-01
+EMP0470,Male,37,Technology,Senior,1017000,9.7,No,Active,Not Applicable,Not Applicable,2017-03-16,,2026-12-01
+EMP0471,Female,23,Sales,Mid-Level,585000,0.3,No,Active,Not Applicable,Not Applicable,2026-08-12,,2026-12-01
+EMP0472,Female,35,Technology,Manager,1408000,4.9,No,Active,Not Applicable,Not Applicable,2022-01-24,,2026-12-01
+EMP0473,Male,42,Sales,Mid-Level,716000,1.9,No,Active,Not Applicable,Not Applicable,2024-12-27,,2026-12-01
+EMP0474,Female,31,Finance,Entry,330000,0.9,Yes,Exited,Voluntary,Work-Life Balance,2022-01-01,2022-11-09,2026-12-01
+EMP0475,Female,42,Finance,Junior,522000,2.0,No,Active,Not Applicable,Not Applicable,2024-11-17,,2026-12-01
+EMP0476,Male,45,Human Resources,Senior,886000,4.2,Yes,Exited,Voluntary,Personal Reasons,2018-04-14,2022-06-19,2026-12-01
+EMP0477,Non-binary,24,Technology,Entry,339000,2.2,No,Active,Not Applicable,Not Applicable,2024-09-23,,2026-12-01
+EMP0478,Male,30,Technology,Mid-Level,803000,0.4,No,Active,Not Applicable,Not Applicable,2026-07-03,,2026-12-01
+EMP0479,Male,43,Technology,Entry,364000,3.4,No,Active,Not Applicable,Not Applicable,2023-07-17,,2026-12-01
+EMP0480,Male,23,Sales,Senior,940000,0.3,No,Active,Not Applicable,Not Applicable,2026-08-19,,2026-12-01
+EMP0481,Female,42,Human Resources,Junior,367000,0.9,No,Active,Not Applicable,Not Applicable,2025-12-20,,2026-12-01
+EMP0482,Male,35,Finance,Junior,496000,2.5,No,Active,Not Applicable,Not Applicable,2024-05-14,,2026-12-01
+EMP0483,Female,21,Operations,Mid-Level,655000,8.3,No,Active,Not Applicable,Not Applicable,2018-08-11,,2026-12-01
+EMP0484,Female,31,Operations,Entry,271000,8.0,No,Active,Not Applicable,Not Applicable,2018-12-08,,2026-12-01
+EMP0485,Female,31,Human Resources,Mid-Level,636000,1.9,No,Active,Not Applicable,Not Applicable,2025-01-15,,2026-12-01
+EMP0486,Male,23,Finance,Junior,471000,6.7,No,Active,Not Applicable,Not Applicable,2020-03-13,,2026-12-01
+EMP0487,Female,30,Sales,Senior,845000,8.7,No,Active,Not Applicable,Not Applicable,2018-03-22,,2026-12-01
+EMP0488,Female,35,Human Resources,Manager,1199000,8.6,No,Active,Not Applicable,Not Applicable,2018-05-07,,2026-12-01
+EMP0489,Male,38,Technology,Mid-Level,717000,5.7,No,Active,Not Applicable,Not Applicable,2021-03-25,,2026-12-01
+EMP0490,Female,33,Marketing,Entry,335000,6.9,No,Active,Not Applicable,Not Applicable,2020-01-07,,2026-12-01
+EMP0491,Male,43,Technology,Entry,344000,0.9,No,Active,Not Applicable,Not Applicable,2026-01-01,,2026-12-01
+EMP0492,Male,36,Technology,Senior,1252000,7.0,No,Active,Not Applicable,Not Applicable,2019-12-14,,2026-12-01
+EMP0493,Female,34,Human Resources,Entry,311000,10.0,No,Active,Not Applicable,Not Applicable,2016-12-12,,2026-12-01
+EMP0494,Female,25,Technology,Mid-Level,838000,0.2,Yes,Exited,Voluntary,Relocation,2025-06-09,2025-08-11,2026-12-01
+EMP0495,Female,35,Sales,Mid-Level,587000,8.5,No,Active,Not Applicable,Not Applicable,2018-05-25,,2026-12-01
+EMP0496,Male,28,Marketing,Mid-Level,730000,1.2,Yes,Exited,Voluntary,Work-Life Balance,2022-05-08,2023-07-18,2026-12-01
+EMP0497,Female,21,Finance,Junior,452000,0.6,No,Active,Not Applicable,Not Applicable,2026-04-17,,2026-12-01
+EMP0498,Female,36,Operations,Senior,874000,0.6,No,Active,Not Applicable,Not Applicable,2026-05-10,,2026-12-01
+EMP0499,Male,34,Sales,Entry,367000,6.4,No,Active,Not Applicable,Not Applicable,2020-07-08,,2026-12-01
+EMP0500,Female,37,Marketing,Mid-Level,696000,3.1,Yes,Exited,Voluntary,Management,2019-01-24,2022-02-24,2026-12-01
